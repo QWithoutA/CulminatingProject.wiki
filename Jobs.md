@@ -12,6 +12,7 @@ Current duties:
 ### Rosauro Tuazon  
 Current duties:  
 -Principle art design  
+-Implementing miscellaneous code (ex. Timer)
 
 ### David Carhart  
 Current duties:  
