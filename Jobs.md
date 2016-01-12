@@ -1,0 +1,19 @@
+## The Occupations of the Group Members
+
+### Timothy Gerard
+Current duties: 
+-Collision methods
+
+### Glen Su
+Current duties:
+-Collision methods
+-Player and other Entities
+
+### Rosauro Tuazon
+Current duties:
+-Principle art design
+
+### David Carhart
+Current duties:
+-Main menu
+-Development of Ground 
