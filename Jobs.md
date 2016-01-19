@@ -17,5 +17,5 @@ Current duties:
 ### David Carhart  
 Current duties:  
 -Main menu  
--Development of Ground   
+-Development of Ground and player collision to bottom of the screen
 -Wiki Management  
