@@ -6,7 +6,7 @@ Current duties:
 
 ### Glen Su  
 Lead Programmer
-Current duties:  
+Current duties:    
 -Collision methods  
 -Player and other Entities  
 
