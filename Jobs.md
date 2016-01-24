@@ -5,7 +5,7 @@ Current duties:
 -Collision methods  
 
 ### Glen Su  
-Lead Programmer
+Lead Programmer  
 Current duties:    
 -Collision methods  
 -Player and other Entities  
