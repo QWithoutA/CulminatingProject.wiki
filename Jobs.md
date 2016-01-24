@@ -4,7 +4,8 @@
 Current duties:   
 -Collision methods  
 
-### Glen Su
+### Glen Su  
+Lead Programmer
 Current duties:  
 -Collision methods  
 -Player and other Entities  
@@ -17,5 +18,5 @@ Current duties:
 ### David Carhart  
 Current duties:  
 -Main menu  
--Development of Ground and player collision to bottom of the screen
+-Development of Ground and player collision to bottom of the screen  
 -Wiki Management  
